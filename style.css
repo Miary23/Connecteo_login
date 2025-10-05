@@ -1,0 +1,82 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  margin : 0;
+}
+
+.hero-body{
+  background: linear-gradient(135deg, #6a11cb, #c5d4ee, #065ad8);
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.form-card{
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.field .label{
+  text-align: left;
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #6a11cb, #c5d4ee, #065ad8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: text;
+  color: transparent;
+}
+
+.input, .textarea, .select {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input:hover{
+  border: 1px solid rgb(155, 157, 160);
+  box-shadow: 0 5px 10px rgb(155, 157, 158);
+}
+.textarea:hover{
+  border: 1px solid rgb(155, 157, 160);
+  box-shadow: 0 5px 10px rgb(155, 157, 158);
+}
+.select:hover{
+  border: 1px solid rgb(155, 157, 160);
+  box-shadow: 0 5px 10px rgb(155, 157, 158);
+}
+
+
+.deux-button{
+  display: flex;
+  justify-content: space-between;
+}
+
+.button-primary{
+  background-color: #6a11cb; color:white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.button-primary:hover{
+  background-color: rgb(238, 45, 167);
+}
+.button-danger{
+  background-color: #f14668;color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.button-danger:hover{
+  background-color: #d43f5f;
+}

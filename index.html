@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Data Entry Form</title>
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css" /> -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <section class="hero is-primary is-bold">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <h1 class="title">Data Entry Form</h1>
+        <h2 class="subtitle">Please fill in the information below</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form -->
+  <section class="section">
+    <div class="container">
+      <div class="card form-card">
+        <div class="card-content">
+          <form id="form">
+            <div class="field">
+              <label class="label">Nom</label>
+              <div class="control">
+                <input class="input" type="text" name="Nom" placeholder="Your Name" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label">Matricule</label>
+              <div class="control">
+                <input class="input" type="text" name="Matricule" placeholder="Your ID" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label">Fonction</label>
+              <div class="control">
+                <input class="input" type="text" name="Fonction" placeholder="Your Function" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label">Poste à Pourvoir</label>
+              <div class="control">
+                <input class="input" type="text" name="Poste_à_Pourvoir" placeholder="Poste à recruter" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label">Code de recrutement</label>
+              <div class="control">
+                <input class="input" type="text" name="Code_de_recrutement" placeholder="Code de recrutement" required />
+              </div>
+            </div>
+            
+            <div class="field">
+              <label class="label">Commentaires de recrutement</label>
+              <div class="control">
+                <textarea class="textarea" name="Commentaires_de_recrutement" placeholder="Commentaires de recrutement" rows="8"></textarea>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label">Date de Validation</label>
+              <div class="control">
+                <input class="input" type="date" name="Date_de_Validation" required />
+              </div>
+            </div>
+
+            <!-- <div class="field">
+              <label class="label">Email</label>
+              <div class="control">
+                <input class="input" type="email" name="Email" placeholder="Your Email" required />
+              </div>
+            </div> -->
+
+            <div class="field">
+              <label class="label">Type de recrutement</label>
+              <div class="control">
+                <select name="Type_de_recrutement" class="select" required>
+                  <option value="" disabled selected>Selectionneeez....</option>
+                  <option value="Renfort">Renfort</option>
+                  <option value="Remplacement">Remplacement</option>
+                  <option value="Autres">Autres</option>
+                </select>
+              </div>
+            </div>
+
+            
+
+            <!-- <div class="field">
+              <label class="label">Gender</label>
+              <div class="control">
+                <label class="radio"><input type="radio" name="Gender" value="male" required /> Male</label>
+                <label class="radio"><input type="radio" name="Gender" value="female" required /> Female</label>
+              </div>
+            </div> -->
+
+            <!-- <div class="field">
+              <label class="label">Agree to Terms</label>
+              <div class="control">
+                <label class="checkbox">
+                  <input type="checkbox" name="Agree To Terms" value="yes" required /> I agree to the terms and conditions
+                </label>
+              </div>
+            </div> -->
+
+
+            <div class="deux-button">
+              <div class="control">
+                <button class="button-primary" type="submit" id="submit-button">Sign Up</button>
+              </div>
+              <div class="control">
+                <button class="button-danger" type="button" id="cancel-button">Cancel</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div id="message"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
